@@ -9,7 +9,7 @@
 **Dosen Pengampu:** Gus Nanang Syaifuddiin  
 **Tahun Akademik:** 2025/Genap  
 **Link GitHub Repository:** [https://github.com/wisnubaik/UAS_DataScience_2025.git]  
-**Link Video Pembahasan:** [MASUKKAN LINK VIDEO YOUTUBE KAMU DISINI]
+**Link Video Pembahasan:** [https://drive.google.com/file/d/1DRPI_8Je5HGiviADmxk-m4vmz0-nRKK_/view?usp=sharing]
 
 ---
 
